@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salão da Andreia</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .animate-fade {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 1s ease;
+    }
+    .animate-fade.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-rose-50 text-gray-800">
+  <!-- Hero -->
+  <section class="h-screen flex flex-col justify-center items-center text-center bg-gradient-to-b from-rose-100 to-rose-50">
+    <h1 class="text-5xl md:text-6xl font-bold text-rose-900 mb-4 animate-fade">Salão da Pri</h1>
+    <p class="text-lg md:text-xl text-gray-600 mb-6 animate-fade">Beleza de mãos, pés e cabelos com carinho 💅💇‍♀️</p>
+    <a href="https://wa.me/5599999999999" target="_blank"
+       class="px-6 py-3 bg-rose-600 text-white rounded-full shadow-lg hover:bg-rose-700 transition transform hover:scale-105 animate-fade">
+       Agende seu horário
+    </a>
+  </section>
+
+  <!-- Serviços -->
+  <section class="py-16 px-6 md:px-20 bg-white text-center">
+    <h2 class="text-3xl font-semibold text-rose-800 mb-10 animate-fade">Nossos Serviços</h2>
+    <div class="grid md:grid-cols-3 gap-10">
+      <div class="p-6 bg-rose-50 rounded-2xl shadow-lg hover:scale-105 transition animate-fade">
+        <img src="https://images.unsplash.com/photo-1604654894611-84b8d79f2b32?auto=format&fit=crop&w=400&q=80" 
+             alt="Unhas" class="w-full h-48 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-bold mb-2">Unhas</h3>
+        <p class="text-gray-600">Manicure e pedicure com técnicas modernas e acabamento impecável.</p>
+      </div>
+      <div class="p-6 bg-rose-50 rounded-2xl shadow-lg hover:scale-105 transition animate-fade">
+        <img src="https://images.unsplash.com/photo-1522336572468-97b06e8ef143?auto=format&fit=crop&w=400&q=80" 
+             alt="Cabelo" class="w-full h-48 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-bold mb-2">Cabelo</h3>
+        <p class="text-gray-600">Corte, coloração, hidratação e escova para realçar sua beleza.</p>
+      </div>
+      <div class="p-6 bg-rose-50 rounded-2xl shadow-lg hover:scale-105 transition animate-fade">
+        <img src="https://images.unsplash.com/photo-1616394584738-ade25f84e3d6?auto=format&fit=crop&w=400&q=80" 
+             alt="Design" class="w-full h-48 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-bold mb-2">Design</h3>
+        <p class="text-gray-600">Estilo personalizado para valorizar ainda mais o seu visual.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section class="py-16 px-6 md:px-20 bg-rose-100 text-center">
+    <h2 class="text-3xl font-semibold text-rose-900 mb-6 animate-fade">Galeria de Trabalhos</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <img src="https://images.unsplash.com/photo-1616394584716-855e6e3e7da1?auto=format&fit=crop&w=400&q=80" 
+           class="rounded-xl shadow-lg hover:scale-105 transition animate-fade">
+      <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=400&q=80" 
+           class="rounded-xl shadow-lg hover:scale-105 transition animate-fade">
+      <img src="https://images.unsplash.com/photo-1616394584870-3b2c69c86582?auto=format&fit=crop&w=400&q=80" 
+           class="rounded-xl shadow-lg hover:scale-105 transition animate-fade">
+      <img src="https://images.unsplash.com/photo-1559599189-95f7d74e3ac7?auto=format&fit=crop&w=400&q=80" 
+           class="rounded-xl shadow-lg hover:scale-105 transition animate-fade">
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section class="py-16 px-6 md:px-20 bg-white text-center">
+    <h2 class="text-3xl font-semibold text-rose-800 mb-6 animate-fade">Sobre a Pri</h2>
+    <p class="max-w-2xl mx-auto text-gray-700 mb-6 animate-fade">
+      Pri é apaixonada por transformar a beleza e autoestima das pessoas. 
+      Com dedicação, carinho e experiência, oferece serviços de manicure, pedicure e cabelo 
+      para você sair ainda mais confiante!
+    </p>
+    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=300&q=80" 
+         alt="Pri" class="w-40 h-40 object-cover rounded-full mx-auto shadow-lg animate-fade">
+  </section>
+
+  <!-- Contato -->
+  <footer class="py-10 bg-rose-900 text-white text-center">
+    <h3 class="text-xl font-bold mb-2 animate-fade">Contato</h3>
+    <p class="animate-fade">📍 Rua Beato João XXIII, 107 - Monte Mor/SP</p>
+    <p class="animate-fade">📱 <a href="https://wa.me/5599999999999" target="_blank" class="underline">WhatsApp</a></p>
+    <div class="mt-6 w-full md:w-2/3 mx-auto animate-fade">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3662.505504314106!2d-47.3101673!3d-22.9468878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8f67d5dcb2a37%3A0xd0e3c84c9a3f2149!2sR.%20Beato%20Jo%C3%A3o%20XXIII%2C%20107%20-%20Monte%20Mor%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1692632723762!5m2!1spt-BR!2sbr" 
+        width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+    <p class="mt-6 animate-fade">© 2025 Salão da Pri</p>
+  </footer>
+
+  <script>
+    // Animações ao rolar
+    const elements = document.querySelectorAll('.animate-fade');
+    const showOnScroll = () => {
+      elements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.classList.add('show');
+        }
+      });
+    };
+    window.addEventListener('scroll', showOnScroll);
+    window.addEventListener('load', showOnScroll);
+  </script>
+</body>
+</html>
